@@ -1,0 +1,7 @@
+Welcome to the pet-store wiki!
+
+This React app is A data store / dynamic layout utility created as a React app, to add and view huge data using using Tables and Forms.
+
+User can add as many such Table + Form layouts using minimal configuration.
+
+It interaction with APIs seamlessly and uses Redux for Store management & lesser n/w calls.
